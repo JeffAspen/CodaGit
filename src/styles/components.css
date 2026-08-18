@@ -44,6 +44,12 @@
   color: var(--color-paper);
 }
 
+@media (max-width: 860px) {
+  .button--header {
+    display: none;
+  }
+}
+
 .table-wrap {
   overflow-x: auto;
   margin: 1.25rem 0 1.75rem;
