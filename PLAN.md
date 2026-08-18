@@ -183,23 +183,23 @@ Example npm scripts:
 ## Implementation Phases
 
 ### Phase 1 — Foundation (Day 1)
-- [ ] Initialize Vite project
-- [ ] Add `content/proposal.md` with full proposal structure
-- [ ] Wire markdown-it parser and HTML injection
-- [ ] Basic typography and layout CSS
+- [x] Initialize Vite project
+- [x] Add `content/proposal.md` with full proposal structure
+- [x] Wire markdown-it parser and HTML injection
+- [x] Basic typography and layout CSS
 
 ### Phase 2 — Website polish (Day 2)
-- [ ] Header with anchor navigation from `h2` headings
-- [ ] Styled tables, blockquotes, and section bands
-- [ ] Mobile-responsive nav (hamburger)
-- [ ] Favicon and meta / Open Graph tags from front matter
+- [x] Header with anchor navigation from `h2` headings
+- [x] Styled tables, blockquotes, and section bands
+- [x] Mobile-responsive nav (hamburger)
+- [x] Favicon and meta / Open Graph tags from front matter
 
 ### Phase 3 — Client-ready (Day 3)
-- [ ] Print stylesheet
-- [ ] Accessibility pass (focus states, contrast, heading order)
+- [x] Print stylesheet
+- [x] Accessibility pass (focus states, contrast, heading order)
 - [ ] Lighthouse performance tuning
 - [ ] Deploy to staging URL
-- [ ] README for “how to edit the proposal”
+- [x] README for “how to edit the proposal”
 
 ### Phase 4 — Optional enhancements
 - [ ] Multiple proposals via `content/*.md` routes
@@ -237,4 +237,4 @@ Example npm scripts:
 | Easy to update | Edit Markdown, redeploy |
 | Client-ready deliverable | Hosted URL + optional PDF export |
 
-Next step: scaffold the Vite project and connect `proposal.md` to the styled frontend (Phase 1).
+The Vite project is scaffolded: `content/proposal.md` is parsed at build time and rendered in a styled site shell. Run `npm install` then `npm run dev` to preview.

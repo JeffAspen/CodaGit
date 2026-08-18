@@ -1,0 +1,35 @@
+:root {
+  --color-ink: #14110f;
+  --color-ink-soft: #3d342c;
+  --color-muted: #6b5e52;
+  --color-cream: #f4efe6;
+  --color-paper: #fffaf3;
+  --color-surface: #ffffff;
+  --color-line: #d9d0c4;
+  --color-copper: #b4532a;
+  --color-copper-hover: #933c1c;
+  --color-copper-soft: #e8d3c5;
+  --color-forest: #2c4a3e;
+  --color-draft: #8a5a12;
+  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "ui-monospace", "SFMono-Regular", Menlo, Consolas, monospace;
+  --max-width: 72rem;
+  --prose-width: 46rem;
+  --header-height: 4.25rem;
+  --section-padding: clamp(3rem, 7vw, 5.5rem);
+  --radius: 0.75rem;
+  --shadow: 0 1px 2px rgb(20 17 15 / 0.06), 0 12px 32px rgb(20 17 15 / 0.06);
+  --focus: 0 0 0 3px var(--color-paper), 0 0 0 5px var(--color-copper);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

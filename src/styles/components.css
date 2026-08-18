@@ -1,0 +1,112 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.button--primary {
+  background: var(--color-copper);
+  color: #fffaf3;
+}
+
+.button--primary:hover {
+  background: var(--color-copper-hover);
+  color: #fffaf3;
+}
+
+.button--ghost {
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-ink);
+}
+
+.button--ghost:hover {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.button--header {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  margin-left: 0.5rem;
+}
+
+.button--header:hover {
+  background: var(--color-copper);
+  color: var(--color-paper);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0 1.75rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+th,
+td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-line);
+}
+
+th {
+  background: var(--color-forest);
+  color: var(--color-paper);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+tbody tr:nth-child(even) {
+  background: rgb(244 239 230 / 0.55);
+}
+
+.content-section h2 {
+  padding-top: 0.35rem;
+}
+
+.content-section h2 .heading-anchor::before {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 3px;
+  margin-bottom: 0.85rem;
+  background: var(--color-copper);
+}
+
+.status-pill {
+  background: var(--color-copper-soft);
+  color: var(--color-draft);
+}
+
+.proposal > h1,
+.proposal > blockquote:first-of-type {
+  display: none;
+}
+
+.proposal em:last-child {
+  color: var(--color-muted);
+}

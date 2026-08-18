@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{documentTitle}}</title>
+    <meta name="description" content="{{description}}" />
+    <meta name="author" content="{{author}}" />
+    <meta name="robots" content="{{robots}}" />
+    <meta property="og:title" content="{{documentTitle}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="{{documentTitle}}" />
+    <meta name="twitter:description" content="{{description}}" />
+    <script type="application/json" id="proposal-meta">{{metaJson}}</script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="wordmark" href="#top" data-studio-name>Your Studio Name</a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+          <span class="visually-hidden">Open menu</span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav aria-label="Proposal sections">
+          <ul class="site-nav__list" data-nav-list></ul>
+        </nav>
+
+        <a class="button button--header" data-cta href="#contact">Get in touch</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <p class="hero__eyebrow" data-hero-eyebrow></p>
+          <h1 id="hero-title" data-hero-title>{{title}}</h1>
+          <p class="hero__lead" data-hero-lead></p>
+          <ul class="hero__meta" data-hero-meta></ul>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#scope-of-work">Review the scope</a>
+            <a class="button button--ghost" href="#contact">Discuss this proposal</a>
+          </div>
+        </div>
+      </section>
+
+      <article class="proposal" id="proposal-content">
+        <!-- PROPOSAL_HTML -->
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="wordmark wordmark--footer" data-studio-name>Your Studio Name</p>
+          <p class="site-footer__tagline" data-studio-tagline></p>
+        </div>
+        <address class="site-footer__contact">
+          <a data-email href="mailto:hello@example.com">hello@example.com</a>
+          <a data-phone href="tel:+15551234567">(555) 123-4567</a>
+        </address>
+        <p class="site-footer__copy">
+          Prepared for <span data-client>{{client}}</span>. Content lives in
+          <code>content/proposal.md</code>.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
